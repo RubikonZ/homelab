@@ -6,9 +6,9 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/traefik/whoami
+    repoURL: https://github.com/RubikonZ/homelab.git
     targetRevision: master
-    path: .
+    path: apps/whoami
   destination:
     server: https://kubernetes.default.svc
     namespace: default
